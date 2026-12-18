@@ -1,4 +1,2 @@
 package com.rag.model;
-
-public class ScoredChunk {
-}
+public record ScoredChunk(Chunk chunk, double vectorScore, double keywordScore, double finalScore) {}
